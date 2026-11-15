@@ -1,0 +1,11 @@
+--- a/src/host.js
++++ b/src/host.js
+@@ -13,7 +13,7 @@
+  * Plain JavaScript — this is a Cordis dynamic plugin host half.
+  */
+ 
+-return {
++export default {
+   apply(ctx) {
+     const lessons = new Map();
+     const order = [];
