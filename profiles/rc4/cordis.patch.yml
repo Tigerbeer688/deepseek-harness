@@ -208,11 +208,6 @@
   config:
     busyEnter: steer
 
-# 错误记忆插件：上游 host.js 是顶层 return 写法，已在 node_modules 内改为 export default
-- insert:
-    - id: mnemosyne
-      name: "dsh-plugin-mnemosyne/src/host.js"
-
 # ===== preset 嵌套 compaction-basic 配置 =====
 # applyEntryPatches 的 entryMap 只索引顶层条目和 group+数组 config 的子条目；
 # preset-*.config 是对象（id/order/plugins），其 plugins 里的 compaction-basic 无法被按 id 定位，
@@ -2162,7 +2157,6 @@
               - id: hy4-flash-free-trial-202612
                 source: promotion
                 modelIds:
-                  - hy4flash-free
                   - hy4.1-flash
                 badge:
                   label: 限时免费
@@ -2997,6 +2991,8 @@
         defaultThinkingEfforts: {}
         pool:
           enabled: true
+          cascadeGuard: true
+          autoWaitForReset: false
           targetModelId: hy4flash
           probeInputTokens: 0
           memberAccountIds:
@@ -3008,6 +3004,7 @@
           autoCheckin: true
           growthRedeem: true
           growthActivity: true
+          growthTravel: false
           refreshCredentials: true
           orderAccountIds: []
     deviceSdkEnabled: true
