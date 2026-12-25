@@ -1,0 +1,59 @@
+{
+  "name": "dsh-profile-web",
+  "private": true,
+  "dependencies": {
+    "@deepseek-ai/dsh-client-locale": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-compaction": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-compaction-basic": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-experimental-auto-review": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-experimental-client-ui-stats": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-experimental-session-search": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-llm-retry": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-mcp-client": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-settings": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-tool-pwsh": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.4",
+    "@earendil-works/pi-ai": "0.87.1",
+    "@furongjun1999/dsh-memory": "link:C:/study/dsh-memory-src",
+    "@tt-a1i/archify-dsh": "1.2.0",
+    "@xmanrui/dsh-im": "5.14.1",
+    "billion-context": "0.1.219",
+    "dsh-artifact": "0.8.1",
+    "dsh-codearts": "1.4.26",
+    "dsh-computer-use-win": "0.7.2",
+    "dsh-connect-workbuddy": "5.43.1",
+    "dsh-context": "0.99.1",
+    "dsh-engram": "0.9.9",
+    "dsh-fetch-shim": "file:fetch-shim",
+    "dsh-free-search": "1.4.7",
+    "dsh-llm-hub": "link:C:/Users/Administrator/.dsh/local-plugins/dsh-llm-hub",
+    "dsh-plugin-mnemosyne": "github:xuviga/dsh-plugin-mnemosyne#739a819850cfcdf7df1b484b10188aa7084ceb32",
+    "dsh-scnet-connect": "2.2.7",
+    "dsh-session-cleaner": "github:fountunt/dsh-session-cleaner",
+    "dsh-settings-scope-shim": "file:settings-scope-shim",
+    "dshmarket": "1.88.10",
+    "treg-dsh": "github:superdesigndev/treg"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-web-app",
+        "dsh-free-search",
+        "dsh-session-cleaner",
+        "@furongjun1999/dsh-memory",
+        "@xmanrui/dsh-im",
+        "dsh-artifact",
+        "dshmarket",
+        "dsh-context",
+        "dsh-llm-hub",
+        "dsh-codearts",
+        "@deepseek-ai/dsh-experimental-session-search",
+        "@deepseek-ai/dsh-client-ui-connectors",
+        "dsh-connect-workbuddy",
+        "dsh-scnet-connect"
+      ],
+      "patchReload": "live"
+    }
+  }
+}
