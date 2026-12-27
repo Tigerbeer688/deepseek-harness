@@ -1,0 +1,57 @@
+{
+  "name": "dsh-profile-rc4-memos",
+  "private": true,
+  "dependencies": {
+    "@deepseek-ai/dsh-client-locale": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-compaction": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-compaction-basic": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-experimental-auto-review": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-experimental-client-ui-stats": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-experimental-session-search": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-llm-retry": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-mcp-client": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-settings": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-tool-pwsh": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.4",
+    "@earendil-works/pi-ai": "0.87.1",
+    "@furongjun1999/dsh-memory": "link:C:/study/dsh-memory-src",
+    "@memtensor/memos-local-plugin": "2.0.22",
+    "@xmanrui/dsh-im": "5.16.0",
+    "dsh-artifact": "0.8.1",
+    "dsh-codearts": "1.4.27",
+    "dsh-computer-use-win": "0.7.2",
+    "dsh-connect-workbuddy": "5.43.6",
+    "dsh-context": "0.100.1",
+    "dsh-engram": "0.9.9",
+    "dsh-fetch-shim": "file:fetch-shim",
+    "dsh-free-search": "1.5.6",
+    "dsh-llm-hub": "link:C:/Users/Administrator/.dsh/local-plugins/dsh-llm-hub",
+    "dsh-scnet-connect": "2.2.8",
+    "dsh-session-cleaner": "github:fountunt/dsh-session-cleaner",
+    "dsh-settings-scope-shim": "file:settings-scope-shim",
+    "dshmarket": "1.89.1"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-web-app",
+        "dsh-free-search",
+        "dsh-session-cleaner",
+        "@furongjun1999/dsh-memory",
+        "@xmanrui/dsh-im",
+        "dsh-artifact",
+        "dsh-context",
+        "dsh-llm-hub",
+        "dsh-codearts",
+        "@deepseek-ai/dsh-experimental-session-search",
+        "@deepseek-ai/dsh-client-ui-connectors",
+        "dsh-connect-workbuddy",
+        "dsh-scnet-connect",
+        "@memtensor/memos-local-plugin",
+        "dshmarket"
+      ],
+      "patchReload": "live"
+    }
+  }
+}
