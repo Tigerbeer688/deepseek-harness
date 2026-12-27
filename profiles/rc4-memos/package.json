@@ -14,7 +14,6 @@
     "@deepseek-ai/dsh-tool-pwsh": "0.3.0-rc.4",
     "@deepseek-ai/dsh-tools": "0.3.0-rc.4",
     "@earendil-works/pi-ai": "0.87.1",
-    "@furongjun1999/dsh-memory": "link:C:/study/dsh-memory-src",
     "@memtensor/memos-local-plugin": "2.0.22",
     "@xmanrui/dsh-im": "5.16.0",
     "dsh-artifact": "0.8.1",
@@ -29,7 +28,8 @@
     "dsh-scnet-connect": "2.2.8",
     "dsh-session-cleaner": "github:fountunt/dsh-session-cleaner",
     "dsh-settings-scope-shim": "file:settings-scope-shim",
-    "dshmarket": "1.89.1"
+    "dshmarket": "1.89.1",
+    "memos-ext": "link:C:/study/memos/memos-ext"
   },
   "dsh": {
     "profile": {
@@ -38,7 +38,6 @@
         "@deepseek-ai/dsh-web-app",
         "dsh-free-search",
         "dsh-session-cleaner",
-        "@furongjun1999/dsh-memory",
         "@xmanrui/dsh-im",
         "dsh-artifact",
         "dsh-context",
@@ -49,6 +48,7 @@
         "dsh-connect-workbuddy",
         "dsh-scnet-connect",
         "@memtensor/memos-local-plugin",
+        "memos-ext",
         "dshmarket"
       ],
       "patchReload": "live"
