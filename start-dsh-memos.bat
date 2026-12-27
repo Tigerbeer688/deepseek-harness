@@ -13,6 +13,7 @@ rem ============================================================================
 setlocal
 cd /d C:\dsh-upgrade-rc4
 set "PATH=C:\node24;%PATH%"
+set "NODE_PATH=C:\Users\Administrator\.dsh\profiles\rc4-memos\node_modules\.pnpm\node_modules"
 
 set "DSH_HOME=C:\Users\Administrator\.dsh"
 set "MDCG_MEMOS_DB=C:\study\newtest\memos\data\memos.db"
