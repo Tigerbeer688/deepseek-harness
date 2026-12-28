@@ -3070,7 +3070,7 @@
     hostLlmEnabled: true
     viewerEnabled: true
     viewerPort: 18901
-    recallTimeoutMs: 8000
+    recallTimeoutMs: 12000
     contextMaxChars: 6000
     toolResultMaxChars: 1200
     failOnStartupError: false
