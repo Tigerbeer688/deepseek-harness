@@ -14,7 +14,12 @@ rem      memory" line instead. Raise the number if you see clean OOM aborts at
 rem      a point where the machine clearly still had RAM.
 rem ============================================================================
 setlocal
-cd /d C:\study\deepseek-harness
+cd /d C:\dsh-rc3
+
+rem  Pin the runtime to Node 24. DSH 0.2.2 requires >= 24.9; the system PATH
+rem  still carries the 22.x MSI install, so put the standalone 24 tree first
+rem  for this launcher only (no global PATH change, easy to revert).
+set "PATH=C:\node24;%PATH%"
 
 set "DSH_LOG=%USERPROFILE%\.dsh\dsh-boot.log"
 set "DSH_PREV=%USERPROFILE%\.dsh\dsh-boot.prev.log"

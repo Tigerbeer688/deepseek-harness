@@ -16,16 +16,23 @@ set "PATH=C:\node24;%PATH%"
 set "NODE_PATH=C:\Users\Administrator\.dsh\profiles\rc4-memos\node_modules\.pnpm\node_modules"
 
 set "DSH_HOME=C:\Users\Administrator\.dsh"
+rem XD Pool: WorkBuddy 5.x stores its sign-in under .workbuddy\auth and runs the
+rem real Electron binary from versions\<ver>\WorkBuddy-app.exe; the launcher at
+rem the install root cannot answer the at-rest key request the plugin sends.
+set "WORKBUDDY_AUTH_FILE=C:\Users\Administrator\.workbuddy\auth\workbuddy-desktop.info"
+set "WORKBUDDY_APP_EXECUTABLE="
+for /f "delims=" %%D in ('dir /b /ad /o-d "C:\Program Files\WorkBuddy\versions" 2^>nul') do if not defined WORKBUDDY_APP_EXECUTABLE if exist "C:\Program Files\WorkBuddy\versions\%%D\WorkBuddy-app.exe" set "WORKBUDDY_APP_EXECUTABLE=C:\Program Files\WorkBuddy\versions\%%D\WorkBuddy-app.exe"
 set "MDCG_MEMOS_DB=C:\study\newtest\memos\data\memos.db"
-set "MDCG_SHIM_GOV_DIR=C:\study\newtest\memos\governance_data"
+set "MEMOS_EXT_DATA=C:\study\newtest\memos\extdata"
+set "MDCG_SHIM_GOV_DIR=C:\study\newtest\memos\extdata"
 set "MDCG_BM25_SCRIPT=C:\study\memos\bm25_service.py"
-set "MDCG_ANCHOR_DIR=C:\study\memos\anchor"
+set "MDCG_ANCHOR_DIR=C:\study\newtest\memos\extdata\anchor"
 set "MDCG_SYNC_BACKEND=memos"
 
 set "DSH_LOG=C:\Users\Administrator\.dsh\dsh-memos-boot.log"
 set "DSH_PREV=C:\Users\Administrator\.dsh\dsh-memos-boot.prev.log"
 set "DSH_LOG_MAX=10485760"
-set "DSH_HEAP_MB=2048"
+set "DSH_HEAP_MB=4096"
 
 if exist "%DSH_LOG%" (
   for %%F in ("%DSH_LOG%") do if %%~zF GTR %DSH_LOG_MAX% move /Y "%DSH_LOG%" "%DSH_PREV%" >nul 2>&1
@@ -40,5 +47,7 @@ for /f "delims=" %%I in ('powershell -NoProfile -Command "Get-Date -Format yyyy-
 rem P0: restore verified plugin patches + BM25 service before boot
 python -X utf8 C:\study\memos\scripts\ensure_memos_patches.py>>"%DSH_LOG%" 2>&1
 if errorlevel 1 >>"%DSH_LOG%" echo [WARN] ensure_memos_patches reported failure
+if exist "C:\Users\Administrator\.dsh\profiles\rc4-memos\node_modules\dsh-our-free-model\package.json" node "C:\study\ofm-ops\ensure-ofm-patch.mjs">>"%DSH_LOG%" 2>&1
+if errorlevel 1 >>"%DSH_LOG%" echo [WARN] ensure-ofm-patch reported failure
 node --max-old-space-size=%DSH_HEAP_MB% apps\cli\lib\bin.js --profile rc4-memos --port 3080 --no-open>>"%DSH_LOG%" 2>&1
 endlocal

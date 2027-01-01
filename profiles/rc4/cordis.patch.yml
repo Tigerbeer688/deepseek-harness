@@ -3007,6 +3007,8 @@
           growthTravel: false
           refreshCredentials: true
           orderAccountIds: []
+      global:
+        enabled: false
     deviceSdkEnabled: true
 - id: dsh-context
   name: dsh-context

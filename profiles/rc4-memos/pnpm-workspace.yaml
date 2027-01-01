@@ -5,14 +5,34 @@
   sharp: true
   '@google/genai': true
   protobufjs: true
+  dsh-providers-hub: true
+  dsh-providers-hub@git+https://github.com/iJetLi/dsh-providers-hub.git: true
+  dsh-providers-hub@https://codeload.github.com/iJetLi/dsh-providers-hub/tar.gz/48f929cd2223da9739d5db4c4299fee1f386da0d: true
+  dsh-providers-hub@git+https://github.com/iJetLi/dsh-providers-hub.git#48f929cd2223da9739d5db4c4299fee1f386da0d: true
 minimumReleaseAgeExclude:
-  - dsh-codearts@1.4.24 || 1.4.25 || 1.4.26 || 1.4.27
-  - dshmarket@1.88.5 || 1.88.6 || 1.88.7 || 1.88.8 || 1.88.10 || 1.88.11 || 1.89.1
+  - dshmarket@1.88.5 || 1.88.6 || 1.88.7 || 1.88.8 || 1.88.10 || 1.88.11 || 1.89.1 || 1.89.3
   - '@v587d/capital-generation@2.42.2'
-  - dsh-free-search@1.3.5 || 1.3.7 || 1.4.0 || 1.4.1 || 1.4.4 || 1.4.5 || 1.4.7 || 1.4.10 || 1.5.0 || 1.5.6 || 1.6.7
-  - dsh-connect-workbuddy@5.41.2 || 5.42.0 || 5.43.0 || 5.43.1 || 5.43.4 || 5.43.6 || 5.43.10
-  - '@xmanrui/dsh-im@5.16.0 || 5.16.1'
-  - dsh-context@0.101.1
+  - dsh-free-search@1.3.5 || 1.3.7 || 1.4.0 || 1.4.1 || 1.4.4 || 1.4.5 || 1.4.7 || 1.4.10 || 1.5.0 || 1.5.6 || 1.6.7 || 1.7.1 || 1.7.5 || 1.7.6
+  - '@xmanrui/dsh-im@5.16.0 || 5.16.1 || 5.16.2'
+  - '@deepseek-ai/dsh-client-locale@0.4.0-rc.2'
+  - '@deepseek-ai/dsh-experimental-client-ui-stats@0.4.0-rc.2'
+  - '@deepseek-ai/dsh-brand@0.4.0-rc.2'
+  - '@deepseek-ai/dsh-compaction-image-offload@0.4.0-rc.2'
+  - '@deepseek-ai/dsh-experimental-session-search@0.4.0-rc.2'
+  - '@deepseek-ai/dsh-session-format-catalog@0.4.0-rc.2'
+  - '@deepseek-ai/dsh-session-format-v0-to-v1@0.4.0-rc.2'
+  - '@deepseek-ai/dsh-session-format-v1-to-v2@0.4.0-rc.2'
+  - '@deepseek-ai/dsh-session-format-v2-to-v3@0.4.0-rc.2'
+  - '@deepseek-ai/dsh-session-format-v3-to-v4@0.4.0-rc.2'
+  - '@deepseek-ai/dsh-session-format@0.4.0-rc.2'
+  - '@deepseek-ai/dsh-session-query@0.4.0-rc.2'
+  - '@deepseek-ai/dsh-session-search@0.4.0-rc.2'
+  - '@deepseek-ai/dsh-session-title@0.4.0-rc.2'
+  - '@deepseek-ai/dsh-tool-session-query@0.4.0-rc.2'
+  - '@deepseek-ai/dsh-tool-todo@0.4.0-rc.2'
+  - '@deepseek-ai/dsh-util-time@0.4.0-rc.2'
+  - dsh-scnet-connect@2.5.0
+  - dsh-model@0.39.15
 overrides:
   '@deepseek-ai/dsh-api-remotes': 0.3.0-rc.4
   '@deepseek-ai/dsh-client-ui-primitives': 0.3.0-rc.4
