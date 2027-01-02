@@ -1,10 +1,3 @@
-- insert:
-    - id: fetch-shim
-      name: "dsh-fetch-shim"
-- insert:
-    - id: settings-scope-shim
-      name: "dsh-settings-scope-shim"
-
 - id: system-prompt
   config:
     personaSuffix: >-
@@ -443,11 +436,14 @@
           compaction: true
           toolResultPruner: true
         config:
-          - id: engram-compaction
-            name: dsh-engram/compaction
+          - id: compaction-basic
+            name: '@deepseek-ai/dsh-compaction-basic'
             config:
-              gcReplacesCompaction: true
-              gcNarrative: true
+              thresholdRatio: 0.7
+              headroomTokens: 65536
+              retainRatio: 0.15
+              maxTokens: 16384
+              compactionRetries: 2
           - id: command-compact
             name: '@deepseek-ai/dsh-command-compact'
           - id: tool-result-pruner
